@@ -2,6 +2,8 @@
 
 Um motorista vende tempo, então olhei o valor do taxímetro por minuto e não por corrida. Usei a amostra de táxi de Nova York que vem no Databricks (`samples.nyctaxi.trips`), com PySpark e SQL no Databricks Free Edition.
 
+![Resultado](images/hero.png)
+
 ## O que encontrei
 
 | Distância | Corridas | US$ por minuto | Minutos em média |
